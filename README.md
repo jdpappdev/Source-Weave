@@ -89,7 +89,7 @@ Source-Weave/
     └── README.md
 ```
 
-Templates are optional aids for durable research artifacts. Do not make a simple answer fill out a form.
+Use the optional [source log](.agents/skills/research-workflow/references/source-log-template.md) when a reader needs to revisit the exact evidence behind a decision. It can point to a web excerpt, GitHub commit and line, PDF page, or media timestamp.
 
 ## Boundaries
 
@@ -97,6 +97,6 @@ Source-Weave provides a research method, not a browser, repository API, transcri
 
 ## Quality and status
 
-This is an initial first-party formulation informed by existing workflow practices. It has received a static review, but no controlled comparison has established improvements in research quality or speed. Read [SOURCES.md](SOURCES.md) for provenance and [CHANGELOG.md](CHANGELOG.md) for revisions.
+The [claim locator pilot](docs/reviews/2026-12-04-claim-locator-pilot.md) tested the optional source log on one real repository assessment. The pilot checked links to the supporting evidence. Research time and credit savings remain unmeasured. Read [SOURCES.md](SOURCES.md) for provenance and [CHANGELOG.md](CHANGELOG.md) for revisions.
 
 **License:** [MIT](LICENSE) for this repository's original content. Third-party references and companion skills retain their own terms; see [SOURCES.md](SOURCES.md).

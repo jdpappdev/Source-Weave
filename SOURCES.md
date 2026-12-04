@@ -23,6 +23,9 @@ No upstream repository or third-party skill text, examples, code, or assets are 
 - Xenova Whisper ONNX models, https://huggingface.co/Xenova/whisper-tiny.en (Apache-2.0; checked 2026-11-14). Referenced as the browser route's downloadable model source; model files are not bundled in Source-Weave.
 - VoltAgent Awesome Agent Skills, https://github.com/VoltAgent/awesome-agent-skills (repository lists MIT; checked 2026-11-27). Used as a discovery catalog and for general skill-quality criteria: clear task-specific descriptions, progressive disclosure, portable paths, and narrowly scoped tools. No listed skill text, code, examples, or assets were copied. The catalog itself states that listed projects are independently maintained and are not audited or guaranteed; each candidate's own license and source must be checked.
 
+- W3C Web Annotation Data Model, https://www.w3.org/TR/annotation-model/#text-quote-selector. The Text Quote Selector informed the instruction to use adjacent text to disambiguate short excerpts.
+- GitHub permanent file links, https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files. Used for guidance on citing code at a specific commit and line.
+
 ## Distribution
 
 Original Source-Weave content is distributed under the MIT License in [LICENSE](LICENSE). This does not grant rights to redistribute third-party materials. Recheck upstream terms before adapting or bundling external content.

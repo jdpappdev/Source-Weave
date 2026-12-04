@@ -34,6 +34,8 @@ For decision-changing claims, seek direct or primary evidence and corroborate im
 - **Inference:** conclusion drawn from the available evidence; explain the reasoning when material.
 - **Unknown:** not established by the available sources.
 
+When a decision-changing claim needs to be rechecked or handed off, link it to the exact place you inspected. Use the [source log](references/source-log-template.md) for durable records. A passage found during recheck still needs to be assessed for what it supports.
+
 Do not equate a source's confidence, a claim tag, a successful command, or a repository description with verification. Preserve contradictory evidence and meaningful limitations. Cite browsed claims with direct links close to the supported statement. For video, use timestamps where they help the reader locate evidence.
 
 ## 4. Synthesize to the requested depth
