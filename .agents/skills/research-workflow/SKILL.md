@@ -51,6 +51,8 @@ Lead with the decision-relevant answer, then include only the useful evidence, t
 
 For a durable research brief or source ledger, use the optional templates in [references](references/). Do not force a template onto simple requests. Keep detailed logs only when the user requests implementation, an experiment, or a durable research artifact.
 
+For technical repository findings or a comparison that will drive a decision, use the [technical evidence review](references/technical-evidence-review.md). Trace the relevant behavior before calling a defect confirmed. For a polished brief, apply the [editorial check](references/editorial-check.md) without changing evidence or uncertainty.
+
 ## 5. Route the next action
 
 - When evaluating AI or productivity advice, verify claims that could change the decision and recommend adopt / experiment / defer / reject. Use [the experiment guide](references/workflow-experiments.md) when a comparison could change the decision. Keep measured outcomes separate from estimates; never claim savings without measurements. Use the optional `transcript-to-experiment` companion when available for deeper transcript analysis.

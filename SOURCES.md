@@ -1,5 +1,7 @@
 # Sources and provenance
 
+The optional technical evidence review and editorial check adapt the local Agent Workflow Kit's `repository-code-review` and `humanize-writing` formulations for research briefs. They do not include upstream code or assets.
+
 The workflow experiment and regression guides are focused adaptations of the local Agent Workflow Kit's `transcript-to-experiment` and `workflow-regression-review` formulations. They retain the evidence and comparison principles for research use. The full skills and unrelated creative, writing, and development guidance are outside this repository's scope.
 
 This repository formulates a first-party research workflow from existing user-selected practices and internal workflow assets. It does not vendor upstream skills, code, prompts, or media.

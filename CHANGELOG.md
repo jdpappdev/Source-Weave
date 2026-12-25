@@ -4,6 +4,8 @@ Notable changes to Source-Weave are recorded here.
 
 ## Unreleased
 
+- Added optional code-evidence and editorial checks for research briefs, adapted from local workflow practices.
+
 - Added optional workflow experiment and regression review guides adapted from the local Agent Workflow Kit.
 
 - Check the live registry and verify the exact release before recommending a package version.
