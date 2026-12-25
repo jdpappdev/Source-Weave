@@ -1,5 +1,7 @@
 # Skill catalog
 
+The research skill includes optional [workflow experiment](.agents/skills/research-workflow/references/workflow-experiments.md) and [regression review](.agents/skills/research-workflow/references/workflow-regression.md) guides. They support research decisions and instruction reviews. The full companion skills remain independently maintained.
+
 | Skill | Purpose | Companion skills (optional) | Maturity |
 | --- | --- | --- | --- |
 | [`research-workflow`](.agents/skills/research-workflow/SKILL.md) | Plan evidence-aware research across web, repositories, agent-skill catalogs, videos, and supplied materials; synthesize findings and route next steps. | `youtube-digest`, `transcript-to-experiment`, `apply-tutorial` | Initial formulation; statically reviewed, not behaviorally benchmarked. |

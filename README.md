@@ -35,6 +35,8 @@ Open your project and start with a request like this.
 
 ## Research templates
 
+For AI-workflow advice, the research skill also provides a [workflow experiment guide](.agents/skills/research-workflow/references/workflow-experiments.md) and an optional [regression review guide](.agents/skills/research-workflow/references/workflow-regression.md). These help define comparisons and assess evidence without requiring separate companion skills.
+
 | Template | Use it when |
 | --- | --- |
 | [Research brief](.agents/skills/research-workflow/references/research-brief-template.md) | You need a recommendation with findings, tradeoffs, open questions, and an actionable handoff. |

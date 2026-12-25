@@ -53,7 +53,8 @@ For a durable research brief or source ledger, use the optional templates in [re
 
 ## 5. Route the next action
 
-- When evaluating AI or productivity advice, use `transcript-to-experiment` if available. Verify claims that could change the decision, recommend adopt / experiment / defer / reject, and define a bounded comparison when useful. Keep measured outcomes separate from estimates; never claim savings without measurements.
+- When evaluating AI or productivity advice, verify claims that could change the decision and recommend adopt / experiment / defer / reject. Use [the experiment guide](references/workflow-experiments.md) when a comparison could change the decision. Keep measured outcomes separate from estimates; never claim savings without measurements. Use the optional `transcript-to-experiment` companion when available for deeper transcript analysis.
+- When proposing a substantial change to reusable research instructions, use [the regression guide](references/workflow-regression.md) to compare the baseline and candidate. Preserve a restore point and report the actual evidence and limits before recommending adoption.
 - When a video tutorial is selected for implementation, use `apply-tutorial` if available. Carry the user's actual goal and target project forward; inspect the target and prerequisites before asking for missing components.
 - Route project work to its owning workspace when known. Make a handoff explicit; research findings do not automatically synchronize across chats or projects.
 - If companion skills are missing, deliver the useful research result and state the specific capability or verification that remains unavailable.

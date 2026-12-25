@@ -4,6 +4,8 @@ Notable changes to Source-Weave are recorded here.
 
 ## Unreleased
 
+- Added optional workflow experiment and regression review guides adapted from the local Agent Workflow Kit.
+
 - Check the live registry and verify the exact release before recommending a package version.
 
 - Extended the source log with claim-level links to specific passages, GitHub lines, PDF pages, or media timestamps, plus a separate locator status.
