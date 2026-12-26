@@ -33,3 +33,7 @@ No upstream repository or third-party skill text, examples, code, or assets are 
 ## Distribution
 
 Original Source-Weave content is distributed under the MIT License in [LICENSE](LICENSE). This does not grant rights to redistribute third-party materials. Recheck upstream terms before adapting or bundling external content.
+
+## ECC repository review
+
+[ECC](https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31) (MIT) informed the research-to-project handoff guidance. The review adapted decision criteria in original wording. No ECC code, hooks, or skill files are bundled here.

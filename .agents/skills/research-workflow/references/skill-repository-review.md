@@ -39,3 +39,9 @@ For a comparison, use a compact table: candidate | fit | evidence and maintenanc
 ## 5. Report the result
 
 Summarize the user's capability gap, the strongest reusable ideas, what already covers them, the chosen disposition, exact evidence inspected, and any remaining blocker. Label static instruction review separately from behavior tested in a real task. Do not claim productivity, accuracy, or cost improvements without measured evidence.
+
+## 6. Route a proposed adaptation
+
+For each selected idea, record the inspected source revision and evidence locator, the existing skill that already owns the behavior, and the smallest proposed change. Distinguish a documented capability from a tested result. Include a concrete check and any unresolved dependency or permission question.
+
+Keep research and implementation decisions separate. A configuration or script found in a repository is evidence to inspect, not permission to run it. Route approved code or UI changes to their owning project. Leave analysis-only requests read-only, and state which actions would require authorization. When a repository bundles hooks or MCP servers, review their scope and data flow before recommending installation.
